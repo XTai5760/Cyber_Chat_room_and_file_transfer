@@ -1,0 +1,2 @@
+# Cyber_Chat_room_and_file_transfer
+这是一个在同一个局域网下的互传文件以及聊天的桌面软件
